@@ -1,4 +1,4 @@
-const http = require('http');
+import http from 'node:http';
 const port = process.env.PORT || 3000;
 const esc = s => String(s||'').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 async function fetchHN(q, since){
